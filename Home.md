@@ -1,1 +1,5 @@
 Welcome to the CarnegieVizLab wiki!
+
+[Getting Started](https://github.com/abensonca/CarnegieVizLab/wiki/Getting-Started)
+
+[Running ParaView in VR Mode](https://github.com/abensonca/CarnegieVizLab/wiki/Running-ParaView-in-VR-Mode)
