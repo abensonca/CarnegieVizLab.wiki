@@ -1,4 +1,4 @@
-If when you click the ART icon (red triangle) it reports "unsuccessful" when attempting to connect and doesn’t give you the "Connect" button, then most likely the ART tracking system needs to be restarted. To do this follow these steps:
+If when you click the ART icon (<img src="https://github.com/abensonca/CarnegieVizLab/wiki/ART_logo_black2.png" alt="ART logo" width="16"/>) it reports "unsuccessful" when attempting to connect and doesn’t give you the "Connect" button, then most likely the ART tracking system needs to be restarted. To do this follow these steps:
 1. Open the compute closet (to the right of the Viz Wall - if it's locked as Charlie Hull or Paul Collison for the key).
 2. Open the front panel of the server rack.
 3. One of the boxes in the rack is labelled "ART" and has the red triangle symbol.
