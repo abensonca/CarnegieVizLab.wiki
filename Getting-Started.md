@@ -10,8 +10,8 @@ This is the panel on the right of the control desk. It’s super simple - tap it
 
 ## Start The Tracking Software
 
-* Click the ART icon - this is the red triangle on the left edge of the left screen
-  * Click “Connect”
+* Click the ART icon - this is the red triangle (<img src="https://github.com/abensonca/CarnegieVizLab/wiki/ART_logo_black2.png" alt="ART logo" width="16"/>) on the left panel of the left screen
+  * Click “Connect” (if the "Connect" button doesn't appear follow the [restart instructions](https://github.com/abensonca/CarnegieVizLab/wiki/Restarting-the-ART-tracking-system))
     * A window should open
 * From the “DTrack3” menu, select “Start”
   * Start the tracking demon
