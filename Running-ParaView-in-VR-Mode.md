@@ -1,4 +1,12 @@
-Currently this is all in the folder `C:\Users\Demon\ParaView` - once it’s all working I’ll create some link to this from the desktop so it can be launched with a single click,
+First start up the tracking system:
+
+* Click the ART icon - this is the red triangle on the left edge of the left screen
+  * Click “Connect”
+    * A window should open
+  * From the “DTrack3” menu, select “Start”
+    * Tracking information should appear in the window.
+
+Next start ParaView. Currently this is all in the folder `C:\Users\Demon\ParaView` - once it’s all working I’ll create some link to this from the desktop so it can be launched with a single click,
 
 * Double-click `start_vrpn.bat`
   * This is the VR server - you should see a shell window open, just ignore it
