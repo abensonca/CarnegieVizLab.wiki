@@ -5,3 +5,5 @@ Welcome to the CarnegieVizLab wiki!
 [Running ParaView in VR Mode](https://github.com/abensonca/CarnegieVizLab/wiki/Running-ParaView-in-VR-Mode)
 
 [Presenting and Showing Videos](https://github.com/abensonca/CarnegieVizLab/wiki/Presenting-and-Showing-Videos)
+
+[VizLab Technical Specs](https://github.com/abensonca/CarnegieVizLab/wiki/VizLab-Technical-Specs)
