@@ -2,8 +2,8 @@
 
 ParaView can read [XDMF](http://www.xdmf.org) files which provide a specification of how to read data from your HDF5 files.
 
-### An example for wrapping dataset stored in [HDF5] file in a [XDMF] file
-Suppose you have some data, e.g. density field, defined on a uniform grid from your simulation, and they are stored in a [HDF5] file, you can create a [XDMF] file which contains the information of the dataset. The [XDMF] file can then be used by ParaView to load the data. An example of the [XDMF] file can be found below
+### An example for wrapping dataset stored in [HDF5] file in a [XDMF](http://www.xdmf.org) file
+Suppose you have some data, e.g. density field, defined on a uniform grid from your simulation, and they are stored in a [HDF5] file, you can create a [XDMF](http://www.xdmf.org) file which contains the information of the dataset. The [XDMF](http://www.xdmf.org) file can then be used by ParaView to load the data. An example of the [XDMF](http://www.xdmf.org) file can be found below
 
 ```
 <?xml version="1.0" ?>
@@ -28,4 +28,4 @@ First, we need to define the `Topology` and `Geometry` of the box. In the exampl
 
 Then we add the information of the data to an `Attribute`. We need to specify the `Dimensions`, `NumberType`, `Precision` and `Format` of the dataset. Finally, `simulation_data.h5:density` specifies the name of [HDF5] file and the name of the dataset in the file.
 
-Now your data are ready to use in ParaView. Just put the [XDMF] file and the [HDF5] in the same folder.
+Now your data are ready to use in ParaView. Just put the [XDMF](http://www.xdmf.org) file and the [HDF5] in the same folder.
