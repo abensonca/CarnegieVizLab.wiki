@@ -13,8 +13,8 @@ Suppose you have some data, e.g. density field, defined on a uniform grid from y
     <Grid Name="Simulation" GridType="Uniform">
       <Topology TopologyType="3DCoRectMesh" Dimensions="256 256 256"/>
       <Geometry GeometryType="ORIGIN_DXDYDZ">
-        <DataItem DataType="Float" Dimensions="3" Format="XML">0.0 0.0 0.0</DataItem>
-        <DataItem DataType="Float" Dimensions="3" Format="XML">1.0 1.0 1.0</DataItem>
+        <DataItem Name="Origin"  DataType="Float" Dimensions="3" Format="XML">0.0 0.0 0.0</DataItem>
+        <DataItem Name="Spacing" DataType="Float" Dimensions="3" Format="XML">1.0 1.0 1.0</DataItem>
       </Geometry>
       <Attribute Name="density" AttributeType="Scalar" Center="Node">
         <DataItem Dimensions="256 256 256" NumberType="Float" Precision="8" Format="HDF">simulation_data.h5:density</DataItem>
@@ -24,7 +24,7 @@ Suppose you have some data, e.g. density field, defined on a uniform grid from y
 </Xdmf>
 ```
 
-First, we need to define the `Topology` and `Geometry` of the box. In the example above, we have a box of size (1,1,1). The data are defined on a uniform 256^3 grid.
+First, we need to define the `Topology` and `Geometry` of the box. In the example above, we have a box with the origin at (0,0,0) and a grid spacing of (1,1,1). The data are defined on a uniform 256^3 grid.
 
 Then we add the information of the data to an `Attribute`. We need to specify the `Dimensions`, `NumberType`, `Precision` and `Format` of the dataset. Finally, `simulation_data.h5:density` specifies the name of [HDF5](https://www.hdfgroup.org/solutions/hdf5/) file and the name of the dataset in the file.
 
