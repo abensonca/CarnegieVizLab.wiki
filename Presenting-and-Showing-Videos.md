@@ -1,6 +1,8 @@
 The display wall is part of an extended desktop seen by the VizLab computer. That means that any window you open on the VizLab computer can be dragged onto the display wall and viewed there.
 
-For convenience there is a hotkey combination - `Win+F11` - which will maximize the active window to fill the entire display wall.
+For convenience there are two hotkey combinations
+* `Win+F11` - which will maximize the active window to fill the entire display wall;
+* `Win+F10` - which will maximize the active window to fill the center rows of the display wall.
 
 ## PowerPoint
 
